@@ -1,5 +1,29 @@
-# CatalystPhysics
-Physics for GT
+# Catalyst Physics
+
+Catalyst Physics gives GT/Bloc developers Smalltalk building blocks for
+interactive physics: bodies, forces, joints, collision handling, and visual
+tools for inspecting a simulation. The implementation currently ships inside
+Catalyst Foundation. This repository is the reserved standalone home, with
+no independent source package yet.
+
+## Available through Foundation
+
+- Static, dynamic, and kinematic body models, shapes, materials, and anchors.
+- Attraction, repulsion, wind, vortex, and other force models.
+- Distance, revolute, prismatic, weld, wheel, mouse, and motor joints.
+- Collision and constraint pipeline packages, sleep configuration, and world state.
+- Bloc/Mondrian integration, motion integration, examples, and tests.
+
+These packages serve Catalyst's Smalltalk tooling and simulations. Compatibility
+with a particular game's physics requirements needs its own evaluation; this
+repository is not an Unreal physics plugin.
+
+## Installation
+
+Install Catalyst through [BVC](https://github.com/BenjaVisionPro/bvc#install)
+and use [Catalyst Foundation](https://github.com/BenjaVisionPro/CatalystFoundation),
+whose Pharo UI group includes the Physics baseline. The source remains in
+Foundation's `BVC-Physics-*` packages while standalone packaging is pending.
 
 ## License
 
